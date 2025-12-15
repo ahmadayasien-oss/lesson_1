@@ -14,7 +14,7 @@ const Css = () => {
       
 
       </Helmet>
-<p>Css page</p>
+
        <Header/>
   <Maincontent NamePage="CSS" designer="ahmad"/>
   

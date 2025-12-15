@@ -4,7 +4,7 @@ import './index.css';
 import App from './App';
 import { BrowserRouter } from 'react-router-dom';
 import { Helmet, HelmetProvider } from 'react-helmet-async';
-
+import * as serviceWorkerRegistration from './serviceWorkerRegistration';
 
 
 
@@ -19,4 +19,4 @@ root.render(
     </BrowserRouter>
   </React.StrictMode>
 );
-
+serviceWorkerRegistration.register();
